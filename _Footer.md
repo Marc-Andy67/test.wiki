@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS TP9;
+
+USE TP9;
+
+CREATE TABLE IF NOT EXISTS Clients (
+    client_id INT AUTO_INCREMENT PRIMARY KEY,
+    nom VARCHAR(50),
+    prenom VARCHAR(50),
+    adresse VARCHAR(50),
+    email VARCHAR(50)
+);
