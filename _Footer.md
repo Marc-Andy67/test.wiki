@@ -1,11 +1,10 @@
-CREATE DATABASE IF NOT EXISTS TP9;
-
 USE TP9;
 
-CREATE TABLE IF NOT EXISTS Clients (
-    client_id INT AUTO_INCREMENT PRIMARY KEY,
-    nom VARCHAR(50),
-    prenom VARCHAR(50),
-    adresse VARCHAR(50),
-    email VARCHAR(50)
+CREATE TABLE IF NOT EXISTS Devis (
+    ID_Devis INT AUTO_INCREMENT PRIMARY KEY,
+    ID_Client INT,
+    Date_Devis DATE,
+    Montant_Total DECIMAL(10, 2),
+    Statut_Devis VARCHAR(20),
+    FOREIGN KEY (ID_Client) REFERENCES Clients(client_id)
 );
